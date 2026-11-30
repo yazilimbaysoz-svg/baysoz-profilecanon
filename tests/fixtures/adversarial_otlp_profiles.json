@@ -1,0 +1,144 @@
+{
+  "resourceProfiles": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "baysoz.labs.vendor",
+            "value": {
+              "stringValue": "Baysöz Labs <baysozlabs@proton.me>"
+            }
+          }
+        ]
+      },
+      "scopeProfiles": [
+        {
+          "profiles": [
+            {
+              "sampleType": {
+                "typeStrindex": 99,
+                "unitStrindex": 2
+              },
+              "samples": [
+                {
+                  "stackIndex": 7,
+                  "linkIndex": 1,
+                  "values": [
+                    "1",
+                    "2"
+                  ],
+                  "timestampsUnixNano": [
+                    "1"
+                  ]
+                },
+                {
+                  "stackIndex": 2,
+                  "attributeIndices": [
+                    9,
+                    2,
+                    2
+                  ],
+                  "values": [],
+                  "timestampsUnixNano": []
+                }
+              ],
+              "timeUnixNano": "1000",
+              "durationNano": "10",
+              "period": "5",
+              "profileId": "AAAAAAAAAAAAAAAAAAAAAA==",
+              "originalPayloadFormat": "pprof",
+              "attributeIndices": [
+                1
+              ]
+            },
+            {
+              "sampleType": {
+                "typeStrindex": 1,
+                "unitStrindex": 2
+              },
+              "profileId": "AAECAwQFBgcICQoLDA0ODw==",
+              "samples": [
+                {
+                  "stackIndex": 1,
+                  "values": [
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "mappingTable": [
+      {},
+      {
+        "memoryStart": "100",
+        "memoryLimit": "50"
+      },
+      {
+        "memoryStart": "1000",
+        "memoryLimit": "2000"
+      }
+    ],
+    "locationTable": [
+      {},
+      {
+        "mappingIndex": 1,
+        "address": "9999",
+        "lines": [
+          {
+            "functionIndex": 5
+          }
+        ]
+      },
+      {
+        "mappingIndex": 2,
+        "address": "5000"
+      }
+    ],
+    "functionTable": [
+      {},
+      {
+        "startLine": "5"
+      }
+    ],
+    "linkTable": [
+      {},
+      {
+        "traceId": "AA==",
+        "spanId": "AA=="
+      }
+    ],
+    "stringTable": [
+      "x",
+      "cpu",
+      "nanoseconds",
+      "cpu"
+    ],
+    "attributeTable": [
+      {},
+      {
+        "keyStrindex": 0
+      },
+      {
+        "keyStrindex": 3
+      }
+    ],
+    "stackTable": [
+      {},
+      {
+        "locationIndices": [
+          1
+        ]
+      },
+      {
+        "locationIndices": [
+          2
+        ]
+      }
+    ]
+  }
+}

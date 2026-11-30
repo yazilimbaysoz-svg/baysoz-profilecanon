@@ -1,0 +1,9 @@
+baysoz-profilecanon
+Copyright (c) 2026 Baysöz Labs <baysozlabs@proton.me>
+
+This product is produced and maintained by Baysöz Labs.
+Licensed under the MIT License; see LICENSE.
+
+The OTLP Profiles field names and normative comments referenced by this project originate
+from the OpenTelemetry Protocol (Apache-2.0). Test fixtures are synthetic and contain no
+production or customer data.

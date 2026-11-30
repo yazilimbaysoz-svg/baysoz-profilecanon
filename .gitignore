@@ -1,0 +1,18 @@
+# Baysöz Labs <baysozlabs@proton.me>
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+*.sarif
+.DS_Store
+
+# uv resolves this zero-runtime-dependency project on demand
+uv.lock

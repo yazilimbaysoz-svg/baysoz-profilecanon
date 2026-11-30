@@ -1,0 +1,89 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "baysoz-profilecanon"
+version = "1.0.0"
+description = "Offline OpenTelemetry Profiles conformance oracle with dictionary-integrity, adversarial fixtures and SARIF CI gates — Baysöz Labs <baysozlabs@proton.me>"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Baysöz Labs", email = "baysozlabs@proton.me" },
+]
+maintainers = [
+  { name = "Baysöz Labs", email = "baysozlabs@proton.me" },
+]
+keywords = [
+  "observability",
+  "opentelemetry",
+  "profiles",
+  "otlp",
+  "sarif",
+  "conformance",
+  "dictionary",
+  "continuous-profiling",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Monitoring",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.9",
+  "semgrep>=1.90",
+]
+
+[project.urls]
+Homepage = "https://github.com/yazilimbaysoz-svg/baysoz-profilecanon"
+Repository = "https://github.com/yazilimbaysoz-svg/baysoz-profilecanon"
+Issues = "https://github.com/yazilimbaysoz-svg/baysoz-profilecanon/issues"
+Documentation = "https://github.com/yazilimbaysoz-svg/baysoz-profilecanon/tree/main/docs"
+Changelog = "https://github.com/yazilimbaysoz-svg/baysoz-profilecanon/blob/main/CHANGELOG.md"
+
+[project.scripts]
+profilecanon = "baysoz_profilecanon.cli:main"
+baysoz-profilecanon = "baysoz_profilecanon.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/baysoz_profilecanon"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src",
+  "tests",
+  "docs",
+  "README.md",
+  "LICENSE",
+  "SECURITY.md",
+  "CHANGELOG.md",
+  "PLAN.md",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "S", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

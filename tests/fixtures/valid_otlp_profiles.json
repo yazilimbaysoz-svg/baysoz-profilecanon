@@ -1,0 +1,148 @@
+{
+  "resourceProfiles": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "checkout-api"
+            }
+          },
+          {
+            "key": "baysoz.labs.vendor",
+            "value": {
+              "stringValue": "Baysöz Labs <baysozlabs@proton.me>"
+            }
+          }
+        ]
+      },
+      "schemaUrl": "https://opentelemetry.io/schemas/1.27.0",
+      "scopeProfiles": [
+        {
+          "scope": {
+            "name": "baysoz.profiler",
+            "version": "1.0.0"
+          },
+          "schemaUrl": "https://opentelemetry.io/schemas/1.27.0",
+          "profiles": [
+            {
+              "sampleType": {
+                "typeStrindex": 1,
+                "unitStrindex": 2
+              },
+              "samples": [
+                {
+                  "stackIndex": 1,
+                  "values": [
+                    "1000000"
+                  ],
+                  "timestampsUnixNano": [
+                    "1700000000100000000"
+                  ]
+                },
+                {
+                  "stackIndex": 2,
+                  "values": [
+                    "2000000"
+                  ],
+                  "timestampsUnixNano": [
+                    "1700000000200000000"
+                  ]
+                }
+              ],
+              "timeUnixNano": "1700000000000000000",
+              "durationNano": "10000000000",
+              "periodType": {
+                "typeStrindex": 3,
+                "unitStrindex": 2
+              },
+              "period": "10000000",
+              "profileId": "AAECAwQFBgcICQoLDA0ODw==",
+              "attributeIndices": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "mappingTable": [
+      {}
+    ],
+    "locationTable": [
+      {},
+      {
+        "mappingIndex": 0,
+        "address": "4096",
+        "lines": [
+          {
+            "functionIndex": 1,
+            "line": "10"
+          }
+        ]
+      },
+      {
+        "mappingIndex": 0,
+        "address": "8192",
+        "lines": [
+          {
+            "functionIndex": 2,
+            "line": "42"
+          }
+        ]
+      }
+    ],
+    "functionTable": [
+      {},
+      {
+        "nameStrindex": 4,
+        "filenameStrindex": 5,
+        "startLine": "10"
+      },
+      {
+        "nameStrindex": 7,
+        "filenameStrindex": 8,
+        "startLine": "42"
+      }
+    ],
+    "linkTable": [
+      {}
+    ],
+    "stringTable": [
+      "",
+      "cpu",
+      "nanoseconds",
+      "wallclock",
+      "do_work",
+      "worker.py",
+      "profile.kind",
+      "event_loop",
+      "loop.py"
+    ],
+    "attributeTable": [
+      {},
+      {
+        "keyStrindex": 6,
+        "value": {
+          "stringValue": "cpu"
+        }
+      }
+    ],
+    "stackTable": [
+      {},
+      {
+        "locationIndices": [
+          1
+        ]
+      },
+      {
+        "locationIndices": [
+          2
+        ]
+      }
+    ]
+  }
+}
