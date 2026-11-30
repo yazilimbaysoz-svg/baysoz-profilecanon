@@ -3,7 +3,7 @@
 **Deterministic offline conformance oracle for OpenTelemetry Profiles (OTLP).**
 
 [![CI](https://github.com/yazilimbaysoz-svg/baysoz-profilecanon/actions/workflows/ci.yml/badge.svg)](https://github.com/yazilimbaysoz-svg/baysoz-profilecanon/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.13%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Semgrep](https://img.shields.io/badge/semgrep-p%2Fdefault-purple)](https://semgrep.dev/)
 [![Version](https://img.shields.io/badge/version-1.0.0-informational)](CHANGELOG.md)
